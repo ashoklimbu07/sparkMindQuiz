@@ -1,12 +1,33 @@
-# React + Vite
+# Our Project: SparkMind – 60s AI-Powered Microlearning Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My first TEJ PBL project- 1, I built  — a microlearning quiz web app called **SparkMind**.
 
-Currently, two official plugins are available:
+This project was part of learning journey, and it pushed me to go beyond the basics. What started as a simple idea turned into a hands-on experience with real-world tools and integrations.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+I initially started with the Open Trivia DB API to fetch quiz questions. As we progressed, I took it further by integrating AI using the Gemini API. At first, API integration felt complex and intimidating, but working on this project helped me understand and implement it with confidence.
 
-## Expanding the ESLint configuration
+## SparkMind in a Nutshell
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **5-question quizzes in 60 seconds** — quick, focused microlearning  
+- **AI-powered quizzes** using Gemini API for structured and clean questions  
+- **Real-time scoring** with instant feedback  
+- **Answer explanations** for better understanding  
+- **Local leaderboard** to track performance  
+
+## Tech Stack
+
+- **Frontend:** React + Vite  
+- **Design:** Figma  
+- **APIs:** Open Trivia DB + Gemini AI  
+- **Storage:** LocalStorage (scores & tracking)  
+
+## What Learned
+
+- API integration in real-world applications  
+- Working with AI APIs  
+- Building fast, interactive UI  
+- Structuring small but meaningful products  
+
+## Live Demo
+
+https://spark-mind-seven.vercel.app
